@@ -1,5 +1,4 @@
-
-## Serializing objects
+Serialize an object is the action of converting the object to JSON string. To do this you only need to use the `serialize` function. For example:
 
 ```dart
 library example;
